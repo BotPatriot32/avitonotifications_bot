@@ -1,7 +1,6 @@
 {
   "initialized": true,
   "sent_message_ids": [
-    "76c0b3f622bebeff6c8db5c1eb31271a",
     "9350609768e96c0eece68b21476639b5",
     "2d169bea3669f274235a64e36ccb3766",
     "19fce79f8e8229cfe50a9a7a2ba8c305",
@@ -1000,7 +999,8 @@
     "d961e13b1621a12317922cb70053d40e",
     "3b0063c0bbf0631352386c15a7f964d0",
     "87a92009fbb65c741e367c76c3eca9a7",
-    "736b4a8f6566a3d1b6da32418ddaf8c7"
+    "736b4a8f6566a3d1b6da32418ddaf8c7",
+    "c6bab012fb3fd4ca504fb40e8e1ffe01"
   ],
   "sent_order_ids": [
     "50000000417939062",
